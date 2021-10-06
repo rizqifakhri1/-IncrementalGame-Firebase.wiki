@@ -31,10 +31,10 @@ IncrementalGame
   * [3.3 Unlock Resource](#33-unlock-resource)
     + [3.3.1 Implementation 1 – Active/Deadactive Game Object](#331-implementation-1---active-deadactive-game-object)
     + [3.3.2 Selected Implementation](#332-selected-implementation)
-- [3.4 Save Data Local](#34-save-data-local)
+  * [3.4 Save Data Local](#34-save-data-local)
     + [3.4.1 Implementation 1 – playerPrefs](#341-implementation-1---playerprefs)
     + [3.4.2 Selected Implementation](#342-selected-implementation)
-- [3.5 Save Data Cloud](#35-save-data-cloud)
+  * [3.5 Save Data Cloud](#35-save-data-cloud)
     + [3.5.1 Implementation 1 – FireBase](#351-implementation-1---firebase)
     + [3.5.2 Selected Implementation](#352-selected-implementation)
 - [4. Technical Design](#4-technical-design)
@@ -115,7 +115,7 @@ Ketika koin yang player miliki sudah mencukupi atau lebih besar dari pada harga 
 > ### 3.3.2 Selected Implementation
 > Active/Deactive Gameobject pada Implementation 1 akan diImplementasikan untuk mekanik unlock resource karena implementasi mudah dalam pengerjaannya
 
-# 3.4 Save Data Local
+## 3.4 Save Data Local
 
 > ### 3.4.1 Implementation 1 – playerPrefs
 > Adapun untuk “Load data” menggunakan perintah PlayerPrefs. Dimana data yang akan di load dalam bentuk JSON, maka kita perlu konversi ke class User Progress Data. Jika tidak didapatkan key datanya, maka perlu dan otomatis akan dibuatkan key baru dan load permainan baru.
@@ -123,7 +123,7 @@ Ketika koin yang player miliki sudah mencukupi atau lebih besar dari pada harga 
 > ### 3.4.2 Selected Implementation
 > Selected Implementation 1 yaitu playerPrefs karena lebih cepat pengerjaannya dan sudah didukung oleh Unity.
 
-# 3.5 Save Data Cloud
+## 3.5 Save Data Cloud
 
 > ### 3.5.1 Implementation 1 – FireBase
 > Menggunakan Firebase untuk penyimpanan cloud statistik dan juga progres pemain. Melakukan pendaftaran dan setting cloud storage-nya terlebih dahulu. Kemudian proses data dalam bentuk JSON. Lalu konversi data JSON tersebut ke class User Progress Data. Jika berhasil mendapatkan file JSON, maka load scene permainannya. Jika tidak berhasil mendapatkan file JSON, maka load game dari local storage dan kemudian akan diunggah progresnya ke penyimpanan cloud.
