@@ -102,6 +102,8 @@ Ketika koin yang player miliki sudah mencukupi atau lebih besar dari pada harga 
 
 ## 4.1 Class Diagram
 
+[https://github.com/rizqifakhri1/-IncrementalGame-Firebase/blob/main/wiki_image/Incremental_UML_Class%20(2).drawio.png](Class Diagram)
+
 ## 4.2 Activity Diagram
 
 # 5 Administrative Data
