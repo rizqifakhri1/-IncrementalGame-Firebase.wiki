@@ -138,7 +138,7 @@ Ketika koin yang player miliki sudah mencukupi atau lebih besar dari pada harga 
 ![](https://github.com/rizqifakhri1/-IncrementalGame-Firebase/blob/main/wiki_image/Incremental_UML_Class%20(2).drawio.png)
 
 ## 4.2 Activity Diagram
-![](https://github.com/rizqifakhri1/-IncrementalGame-Firebase/blob/main/wiki_image/Diagram%20Flow.png)
+![](https://github.com/rizqifakhri1/-IncrementalGame-Firebase/blob/main/wiki_image/Activity%20Diagram%20Rev3.png)
 
 # 5 Administrative Data
 Akun Firebase : rizqifakhri@gmail.com
